@@ -1,0 +1,80 @@
+[
+    {
+        "name": "Vegetables",
+        "amount": 500.0,
+        "category": "Groceries",
+        "date": "2025-08-20 18:26:32"
+    },
+    {
+        "name": "Fruits",
+        "amount": 250.0,
+        "category": "Groceries",
+        "date": "2025-08-20 18:26:45"
+    },
+    {
+        "name": "Pens",
+        "amount": 50.0,
+        "category": "Stationary",
+        "date": "2025-08-20 18:27:02"
+    },
+    {
+        "name": "Pencils",
+        "amount": 10.0,
+        "category": "Stationary",
+        "date": "2025-08-20 18:27:20"
+    },
+    {
+        "name": "Earphones",
+        "amount": 500.0,
+        "category": "Electronics",
+        "date": "2025-08-21 09:48:26"
+    },
+    {
+        "name": "USB Cable",
+        "amount": 500.0,
+        "category": "Electronics",
+        "date": "2025-08-21 09:48:46"
+    },
+    {
+        "name": "AUX Cable",
+        "amount": 500.0,
+        "category": "Electronics",
+        "date": "2025-08-21 09:49:00"
+    },
+    {
+        "name": "Mouse",
+        "amount": 500.0,
+        "category": "Electronics",
+        "date": "2025-08-21 09:49:16"
+    },
+    {
+        "name": "Milk",
+        "amount": 100.0,
+        "category": "Groceries",
+        "date": "2025-08-21 09:50:18"
+    },
+    {
+        "name": "Eggs",
+        "amount": 100.0,
+        "category": "Groceries",
+        "date": "2025-08-21 09:50:31"
+    },
+    {
+        "name": "Bread",
+        "amount": 100.0,
+        "category": "Groceries",
+        "date": "2025-08-21 09:50:46"
+    },
+    {
+        "name": "Notebooks",
+        "amount": 200.0,
+        "category": "Stationary",
+        "date": "2025-08-21 09:51:33"
+    },
+    {
+        "name": "Compass",
+        "amount": 25.0,
+        "category": "Stationary",
+        "date": "2025-08-21 09:52:00"
+    }
+]
